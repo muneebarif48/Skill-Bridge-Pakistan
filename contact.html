@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — Skill Bridge Pakistan</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar navbar-expand-lg sb-navbar fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand sb-brand" href="index.html">
+      <span class="sb-brand-icon"><i class="bi bi-mortarboard-fill"></i></span>
+      Skill<span class="text-accent">Bridge</span> <span class="sb-brand-sub">Pakistan</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navContent">
+      <ul class="navbar-nav mx-auto sb-nav-links">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+        <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+        <li class="nav-item"><a class="nav-link" href="jobs.html">Jobs</a></li>
+        <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="institutes.html">Institutes</a></li>
+        <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex sb-nav-auth">
+        <a href="login.html" class="btn btn-link sb-link-btn">Log in</a>
+        <a href="register.html" class="btn sb-btn-primary">Register</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== CONTACT HERO ========== -->
+<header class="sb-about-hero">
+  <div class="container text-center">
+    <span class="sb-eyebrow reveal">Get in touch</span>
+    <h1 class="sb-about-title reveal">We'd love to <span class="text-gradient">hear from you</span></h1>
+    <p class="sb-about-text reveal">Have questions about our career roadmaps, courses, or partnerships? We are here to help.</p>
+  </div>
+</header>
+
+<!-- ========== CONTACT SECTION ========== -->
+<section class="sb-section sb-auth-section">
+  <div class="container">
+    <div class="row g-5">
+      <!-- Contact details -->
+      <div class="col-lg-5 reveal">
+        <div class="sb-icon-card h-auto mb-4">
+          <h4 class="mb-3" style="font-family: 'Poppins', sans-serif; font-weight: 700;">Contact Information</h4>
+          <p class="mb-4">Feel free to reach out to us through any of the channels below. Our team typically responds within 24 hours.</p>
+          <div class="d-flex flex-column gap-3">
+            <div class="d-flex align-items-center gap-3">
+              <div class="sb-icon-box sb-icon-blue flex-shrink-0"><i class="bi bi-envelope"></i></div>
+              <div>
+                <h6 class="mb-0 fw-bold">Email Us</h6>
+                <a href="mailto:hello@skillbridge.pk" class="text-decoration-none" style="color: var(--sb-text-light);">hello@skillbridge.pk</a>
+              </div>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+              <div class="sb-icon-box sb-icon-teal flex-shrink-0"><i class="bi bi-telephone"></i></div>
+              <div>
+                <h6 class="mb-0 fw-bold">Call Us</h6>
+                <a href="tel:+923000000000" class="text-decoration-none" style="color: var(--sb-text-light);">+92 300 0000000</a>
+              </div>
+            </div>
+            <div class="d-flex align-items-center gap-3">
+              <div class="sb-icon-box sb-icon-amber flex-shrink-0"><i class="bi bi-geo-alt"></i></div>
+              <div>
+                <h6 class="mb-0 fw-bold">Our Location</h6>
+                <span style="color: var(--sb-text-light);">Islamabad, Pakistan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="sb-icon-card h-auto">
+          <h5 class="mb-3" style="font-family: 'Poppins', sans-serif; font-weight: 700;">Connect With Us</h5>
+          <div class="sb-social mt-0">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact form -->
+      <div class="col-lg-7 reveal">
+        <div class="sb-quiz-page-card m-0" style="max-width: 100%;">
+          <h4 class="mb-3" style="font-family: 'Poppins', sans-serif; font-weight: 700;">Send us a message</h4>
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="sb-form-group">
+                  <label for="contactName" class="sb-form-label">Full name</label>
+                  <div class="sb-form-input-wrap">
+                    <i class="bi bi-person sb-form-input-icon"></i>
+                    <input type="text" id="contactName" class="sb-form-input" placeholder="Your name">
+                  </div>
+                  <p class="sb-form-error" id="contactNameError"></p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="sb-form-group">
+                  <label for="contactEmail" class="sb-form-label">Email address</label>
+                  <div class="sb-form-input-wrap">
+                    <i class="bi bi-envelope sb-form-input-icon"></i>
+                    <input type="email" id="contactEmail" class="sb-form-input" placeholder="you@example.com">
+                  </div>
+                  <p class="sb-form-error" id="contactEmailError"></p>
+                </div>
+              </div>
+            </div>
+            <div class="sb-form-group mt-3">
+              <label for="contactSubject" class="sb-form-label">Subject</label>
+              <div class="sb-form-input-wrap">
+                <i class="bi bi-chat-left-text sb-form-input-icon"></i>
+                <input type="text" id="contactSubject" class="sb-form-input" placeholder="How can we help?">
+              </div>
+              <p class="sb-form-error" id="contactSubjectError"></p>
+            </div>
+            <div class="sb-form-group mt-3">
+              <label for="contactMessage" class="sb-form-label">Message</label>
+              <div class="sb-form-input-wrap">
+                <i class="bi bi-chat-left-dots sb-form-input-icon" style="top: 0.95rem;"></i>
+                <textarea id="contactMessage" class="sb-form-input" rows="5" placeholder="Write your message here..." style="height: auto; padding-top: 0.7rem; padding-bottom: 0.7rem;"></textarea>
+              </div>
+              <p class="sb-form-error" id="contactMessageError"></p>
+            </div>
+            <button type="submit" class="btn sb-btn-primary w-100 mt-4 sb-auth-submit" id="contactSubmitBtn">Send message</button>
+            
+            <p class="sb-form-success d-none mt-3" id="contactSuccess" style="font-size: 0.92rem; font-weight: 500;">
+              <i class="bi bi-check-circle-fill"></i> Thank you! Your message has been sent successfully. We will get back to you soon.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="sb-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="navbar-brand sb-brand sb-brand-footer" href="index.html">
+          <span class="sb-brand-icon"><i class="bi bi-mortarboard-fill"></i></span>
+          Skill<span class="text-accent">Bridge</span> Pakistan
+        </a>
+        <p class="sb-footer-text">Bridging the gap between learning and career success for students, graduates, professionals, and employers across Pakistan.</p>
+        <div class="sb-social">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="sb-footer-head">Quick links</h6>
+        <ul class="sb-footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+          <li><a href="courses.html">Courses</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="sb-footer-head">Explore</h6>
+        <ul class="sb-footer-links">
+          <li><a href="institutes.html">Institutes</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="sb-footer-head">Resources</h6>
+        <ul class="sb-footer-links">
+          <li><a href="careers.html">Career Roadmaps</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="courses.html">Learning Resources</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="sb-footer-head">Contact</h6>
+        <ul class="sb-footer-links">
+          <li><i class="bi bi-envelope"></i> hello@skillbridge.pk</li>
+          <li><i class="bi bi-telephone"></i> +92 300 0000000</li>
+          <li><i class="bi bi-geo-alt"></i> Islamabad, Pakistan</li>
+        </ul>
+      </div>
+    </div>
+    <hr class="sb-footer-rule">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 sb-footer-bottom">
+      <p class="mb-0">&copy; 2026 Skill Bridge Pakistan. All rights reserved.</p>
+      <div class="d-flex gap-3">
+        <a href="#" class="sb-footer-legal">Privacy Policy</a>
+        <a href="#" class="sb-footer-legal">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

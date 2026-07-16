@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jobs — Skill Bridge Pakistan</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar navbar-expand-lg sb-navbar fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand sb-brand" href="index.html">
+      <span class="sb-brand-icon"><i class="bi bi-mortarboard-fill"></i></span>
+      Skill<span class="text-accent">Bridge</span> <span class="sb-brand-sub">Pakistan</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navContent">
+      <ul class="navbar-nav mx-auto sb-nav-links">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+        <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+        <li class="nav-item"><a class="nav-link active" href="jobs.html">Jobs</a></li>
+        <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="institutes.html">Institutes</a></li>
+        <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex sb-nav-auth">
+        <a href="login.html" class="btn btn-link sb-link-btn">Log in</a>
+        <a href="register.html" class="btn sb-btn-primary">Register</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== JOBS HERO ========== -->
+<header class="sb-about-hero">
+  <div class="container text-center">
+    <span class="sb-eyebrow reveal">Jobs</span>
+    <h1 class="sb-about-title reveal">Find your next <span class="text-gradient">opportunity</span></h1>
+    <p class="sb-about-text reveal">Full-time roles, internships, and remote openings across Pakistan.</p>
+  </div>
+</header>
+
+<!-- ========== SEARCH / FILTER BAR ========== -->
+<section class="sb-section sb-jobs-section">
+  <div class="container">
+    <div class="sb-filter-bar reveal">
+      <div class="sb-filter-field">
+        <label for="jobSearchInput">Search</label>
+        <input type="text" id="jobSearchInput" placeholder="Search by title, company, or skill">
+      </div>
+      <div class="sb-filter-field">
+        <label for="jobCitySelect">City</label>
+        <select id="jobCitySelect">
+          <option value="all">All cities</option>
+          <option value="Karachi">Karachi</option>
+          <option value="Lahore">Lahore</option>
+          <option value="Islamabad">Islamabad</option>
+          <option value="Faisalabad">Faisalabad</option>
+          <option value="Peshawar">Peshawar</option>
+        </select>
+      </div>
+      <div class="sb-filter-field">
+        <label for="jobTypeSelect">Type</label>
+        <select id="jobTypeSelect">
+          <option value="all">All</option>
+          <option value="Full-time">Full-time</option>
+          <option value="Internship">Internship</option>
+          <option value="Remote">Remote</option>
+        </select>
+      </div>
+      <button type="button" class="btn sb-btn-primary sb-filter-reset" id="jobResetBtn">Reset</button>
+    </div>
+
+    <!-- Job cards render here -->
+    <div class="row g-4 mt-1" id="jobsGrid"></div>
+
+    <p class="sb-jobs-empty d-none text-center reveal" id="jobsEmptyState">
+      No jobs match your filters right now — try a different search or reset.
+    </p>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="sb-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="navbar-brand sb-brand sb-brand-footer" href="index.html">
+          <span class="sb-brand-icon"><i class="bi bi-mortarboard-fill"></i></span>
+          Skill<span class="text-accent">Bridge</span> Pakistan
+        </a>
+        <p class="sb-footer-text">Bridging the gap between learning and career success for students, graduates, professionals, and employers across Pakistan.</p>
+        <div class="sb-social">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="sb-footer-head">Quick links</h6>
+        <ul class="sb-footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+          <li><a href="courses.html">Courses</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="sb-footer-head">Explore</h6>
+        <ul class="sb-footer-links">
+          <li><a href="institutes.html">Institutes</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="sb-footer-head">Resources</h6>
+        <ul class="sb-footer-links">
+          <li><a href="careers.html">Career Roadmaps</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="courses.html">Learning Resources</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="sb-footer-head">Contact</h6>
+        <ul class="sb-footer-links">
+          <li><i class="bi bi-envelope"></i> hello@skillbridge.pk</li>
+          <li><i class="bi bi-telephone"></i> +92 300 0000000</li>
+          <li><i class="bi bi-geo-alt"></i> Islamabad, Pakistan</li>
+        </ul>
+      </div>
+    </div>
+    <hr class="sb-footer-rule">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 sb-footer-bottom">
+      <p class="mb-0">&copy; 2026 Skill Bridge Pakistan. All rights reserved.</p>
+      <div class="d-flex gap-3">
+        <a href="#" class="sb-footer-legal">Privacy Policy</a>
+        <a href="#" class="sb-footer-legal">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

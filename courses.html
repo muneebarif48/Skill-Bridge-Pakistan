@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses — Skill Bridge Pakistan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg sb-navbar fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand sb-brand" href="index.html">
+        <span class="sb-brand-icon"><i class="bi bi-mortarboard-fill"></i></span>
+        Skill<span class="text-accent">Bridge</span> <span class="sb-brand-sub">Pakistan</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav mx-auto sb-nav-links">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+          <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+          <li class="nav-item"><a class="nav-link" href="jobs.html">Jobs</a></li>
+          <li class="nav-item"><a class="nav-link active" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="institutes.html">Institutes</a></li>
+          <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex sb-nav-auth">
+          <a href="login.html" class="btn btn-link sb-link-btn">Log in</a>
+          <a href="register.html" class="btn sb-btn-primary">Register</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== COURSES HERO ========== -->
+  <header class="sb-about-hero">
+    <div class="container text-center">
+      <span class="sb-eyebrow reveal">Courses</span>
+      <h1 class="sb-about-title reveal">Learn skills that lead to <span class="text-gradient">real careers</span></h1>
+      <p class="sb-about-text reveal">Short, focused courses across the fields Pakistani employers are hiring for.</p>
+    </div>
+  </header>
+
+  <!-- ========== FILTER PILLS + COURSE GRID ========== -->
+  <section class="sb-section sb-courses-section">
+    <div class="container">
+
+      <div class="sb-filter-pills reveal" id="courseFilterPills">
+        <button type="button" class="sb-pill active" data-category="all">All</button>
+        <button type="button" class="sb-pill" data-category="web-development">Web Development</button>
+        <button type="button" class="sb-pill" data-category="ai">AI</button>
+        <button type="button" class="sb-pill" data-category="data-science">Data Science</button>
+        <button type="button" class="sb-pill" data-category="graphic-design">Graphic Design</button>
+        <button type="button" class="sb-pill" data-category="ui-ux">UI/UX</button>
+        <button type="button" class="sb-pill" data-category="cyber-security">Cyber Security</button>
+        <button type="button" class="sb-pill" data-category="digital-marketing">Digital Marketing</button>
+        <button type="button" class="sb-pill" data-category="cloud-computing">Cloud Computing</button>
+        <button type="button" class="sb-pill" data-category="business">Business</button>
+        <button type="button" class="sb-pill" data-category="mobile-development">Mobile Development</button>
+      </div>
+
+      <div class="row g-4" id="coursesGrid">
+
+        <div class="col-md-6 col-lg-4 course-item" data-category="web-development">
+          <div class="sb-course-card">
+            <div class="sb-icon-box sb-icon-blue"><i class="bi bi-code-slash"></i></div>
+            <h5>Web Development</h5>
+            <p>HTML, CSS, JavaScript, React and modern web tooling.</p>
+            <div class="sb-tags"><span>12 weeks</span><span class="sb-tag-level">Beginner &rarr; Advanced</span></div>
+            <a href="#" class="sb-btn-sm-outline sb-course-btn">Explore</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-category="ai">
+          <div class="sb-course-card">
+            <div class="sb-icon-box sb-icon-amber"><i class="bi bi-cpu"></i></div>
+            <h5>AI</h5>
+            <p>Foundations of AI, machine learning, and applied deep learning.</p>
+            <div class="sb-tags"><span>16 weeks</span><span class="sb-tag-level">Intermediate</span></div>
+            <a href="#" class="sb-btn-sm-outline sb-course-btn">Explore</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-category="data-science">
+          <div class="sb-course-card">
+            <div class="sb-icon-box sb-icon-teal"><i class="bi bi-bar-chart"></i></div>
+            <h5>Data Science</h5>
+            <p>Python, SQL, statistics, visualization, and modeling.</p>
+            <div class="sb-tags"><span>14 weeks</span><span class="sb-tag-level">Intermediate</span></div>
+            <a href="#" class="sb-btn-sm-outline sb-course-btn">Explore</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-category="graphic-design">
+          <div class="sb-course-card">
+            <div class="sb-icon-box sb-icon-amber"><i class="bi bi-palette2"></i></div>
+            <h5>Graphic Design</h5>
+            <p>Design principles, Photoshop, Illustrator, and typography.</p>
+            <div class="sb-tags"><span>10 weeks</span><span class="sb-tag-level">Beginner</span></div>
+            <a href="#" class="sb-btn-sm-outline sb-course-btn">Explore</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-category="ui-ux">
+          <div class="sb-course-card">
+            <div class="sb-icon-box sb-icon-blue"><i class="bi bi-stars"></i></div>
+            <h5>UI/UX</h5>
+            <p>Design thinking, Figma, systems, and user research.</p>
+            <div class="sb-tags"><span>10 weeks</span><span class="sb-tag-level">Beginner</span></div>
+            <a href="#" class="sb-btn-sm-outline sb-course-btn">Explore</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-category="cyber-security">
+          <div class="sb-course-card">
+            <div class="sb-icon-box sb-icon-amber"><i class="bi bi-shield-lock"></i></div>
+            <h5>Cyber Security</h5>
+            <p>Network security, ethical hacking, and defense basics.</p>
+            <div class="sb-tags"><span>12 weeks</span><span class="sb-tag-level">Intermediate</span></div>
+            <a href="#" class="sb-btn-sm-outline sb-course-btn">Explore</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-category="digital-marketing">
+          <div class="sb-course-card">
+            <div class="sb-icon-box sb-icon-amber"><i class="bi bi-megaphone"></i></div>
+            <h5>Digital Marketing</h5>
+            <p>SEO, content, paid ads, and analytics for growth.</p>
+            <div class="sb-tags"><span>8 weeks</span><span class="sb-tag-level">Beginner</span></div>
+            <a href="#" class="sb-btn-sm-outline sb-course-btn">Explore</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-category="cloud-computing">
+          <div class="sb-course-card">
+            <div class="sb-icon-box sb-icon-blue"><i class="bi bi-cloud"></i></div>
+            <h5>Cloud Computing</h5>
+            <p>AWS, Docker, CI/CD, and cloud architecture patterns.</p>
+            <div class="sb-tags"><span>12 weeks</span><span class="sb-tag-level">Intermediate</span></div>
+            <a href="#" class="sb-btn-sm-outline sb-course-btn">Explore</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-category="business">
+          <div class="sb-course-card">
+            <div class="sb-icon-box sb-icon-teal"><i class="bi bi-briefcase"></i></div>
+            <h5>Business</h5>
+            <p>Entrepreneurship, product thinking, and business strategy.</p>
+            <div class="sb-tags"><span>8 weeks</span><span class="sb-tag-level">Beginner</span></div>
+            <a href="#" class="sb-btn-sm-outline sb-course-btn">Explore</a>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 course-item" data-category="mobile-development">
+          <div class="sb-course-card">
+            <div class="sb-icon-box sb-icon-blue"><i class="bi bi-phone"></i></div>
+            <h5>Mobile Development</h5>
+            <p>Build cross-platform mobile apps with Flutter or React Native.</p>
+            <div class="sb-tags"><span>12 weeks</span><span class="sb-tag-level">Intermediate</span></div>
+            <a href="#" class="sb-btn-sm-outline sb-course-btn">Explore</a>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="sb-jobs-empty d-none text-center reveal" id="coursesEmptyState">
+        No courses in this category yet — check back soon.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="sb-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="navbar-brand sb-brand sb-brand-footer" href="index.html">
+            <span class="sb-brand-icon"><i class="bi bi-mortarboard-fill"></i></span>
+            Skill<span class="text-accent">Bridge</span> Pakistan
+          </a>
+          <p class="sb-footer-text">Bridging the gap between learning and career success for students, graduates,
+            professionals, and employers across Pakistan.</p>
+          <div class="sb-social">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter-x"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="sb-footer-head">Quick links</h6>
+          <ul class="sb-footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+            <li><a href="courses.html">Courses</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="sb-footer-head">Explore</h6>
+          <ul class="sb-footer-links">
+            <li><a href="institutes.html">Institutes</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="sb-footer-head">Resources</h6>
+          <ul class="sb-footer-links">
+            <li><a href="careers.html">Career Roadmaps</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="courses.html">Learning Resources</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="sb-footer-head">Contact</h6>
+          <ul class="sb-footer-links">
+            <li><i class="bi bi-envelope"></i> hello@skillbridge.pk</li>
+            <li><i class="bi bi-telephone"></i> +92 300 0000000</li>
+            <li><i class="bi bi-geo-alt"></i> Islamabad, Pakistan</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="sb-footer-rule">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 sb-footer-bottom">
+        <p class="mb-0">&copy; 2026 Skill Bridge Pakistan. All rights reserved.</p>
+        <div class="d-flex gap-3">
+          <a href="#" class="sb-footer-legal">Privacy Policy</a>
+          <a href="#" class="sb-footer-legal">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — Skill Bridge Pakistan</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar navbar-expand-lg sb-navbar fixed-top scrolled" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand sb-brand" href="index.html">
+      <span class="sb-brand-icon"><i class="bi bi-mortarboard-fill"></i></span>
+      Skill<span class="text-accent">Bridge</span> <span class="sb-brand-sub">Pakistan</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navContent">
+      <ul class="navbar-nav mx-auto sb-nav-links">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+        <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+        <li class="nav-item"><a class="nav-link" href="jobs.html">Jobs</a></li>
+        <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="institutes.html">Institutes</a></li>
+        <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex sb-nav-auth align-items-center" id="navAuthSection">
+        <span class="navbar-text me-3 d-none d-lg-inline-block fw-semibold" style="color: var(--sb-text);"><i class="bi bi-person-circle"></i> <span id="navUserName">Hamza Riaz</span></span>
+        <button type="button" class="btn sb-btn-outline px-3" id="navLogoutBtn" style="border-radius: 8px; font-weight:600; font-size:0.85rem;">Log out</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== DASHBOARD HERO ========== -->
+<header class="sb-about-hero" style="padding-bottom: 2rem;">
+  <div class="container">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+      <div>
+        <span class="sb-eyebrow reveal">User Dashboard</span>
+        <h1 class="sb-about-title reveal text-start m-0">Welcome back, <span class="text-gradient" id="dashUserName">Hamza Riaz</span>!</h1>
+        <p class="sb-about-text reveal text-start m-0 mt-2">Track your learning progress, mentor sessions, and career applications.</p>
+      </div>
+      <div class="reveal">
+        <span class="badge bg-success-subtle text-success p-2 px-3 rounded-pill fw-bold" style="border: 1px solid rgba(25,135,84,0.2);"><i class="bi bi-patch-check-fill"></i> Verified Learner Profile</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ========== DASHBOARD CONTENT ========== -->
+<section class="sb-section pt-3">
+  <div class="container">
+    <!-- Stat Cards -->
+    <div class="row g-4 mb-5 reveal">
+      <div class="col-md-3 col-sm-6">
+        <div class="sb-icon-card text-center p-3 py-4">
+          <div class="sb-icon-box sb-icon-blue mx-auto mb-2"><i class="bi bi-journal-bookmark-fill"></i></div>
+          <h3 class="fw-bold mt-2 mb-1" style="font-family:'Poppins',sans-serif;">2</h3>
+          <p class="mb-0 fs-8 text-muted">Courses Enrolled</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="sb-icon-card text-center p-3 py-4">
+          <div class="sb-icon-box sb-icon-teal mx-auto mb-2"><i class="bi bi-award-fill"></i></div>
+          <h3 class="fw-bold mt-2 mb-1" style="font-family:'Poppins',sans-serif;">1</h3>
+          <p class="mb-0 fs-8 text-muted">Certificates Earned</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="sb-icon-card text-center p-3 py-4">
+          <div class="sb-icon-box sb-icon-amber mx-auto mb-2"><i class="bi bi-clock-history"></i></div>
+          <h3 class="fw-bold mt-2 mb-1" style="font-family:'Poppins',sans-serif;">45h</h3>
+          <p class="mb-0 fs-8 text-muted">Study Hours</p>
+        </div>
+      </div>
+      <div class="col-md-3 col-sm-6">
+        <div class="sb-icon-card text-center p-3 py-4">
+          <div class="sb-icon-box sb-icon-blue mx-auto mb-2"><i class="bi bi-briefcase-fill"></i></div>
+          <h3 class="fw-bold mt-2 mb-1" style="font-family:'Poppins',sans-serif;">5</h3>
+          <p class="mb-0 fs-8 text-muted">Saved Jobs</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Enrolled Courses -->
+      <div class="col-lg-8 reveal">
+        <div class="sb-icon-card h-auto p-4 mb-4">
+          <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+            <h4 class="m-0 fw-bold" style="font-family:'Poppins',sans-serif;">My Courses</h4>
+            <a href="courses.html" class="btn sb-btn-sm-outline">Explore Courses</a>
+          </div>
+
+          <!-- Course 1 -->
+          <div class="p-3 border rounded-3 mb-3 bg-light">
+            <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-2">
+              <div class="d-flex align-items-center gap-3">
+                <div class="sb-icon-box sb-icon-blue flex-shrink-0" style="width: 40px; height: 40px; font-size: 1rem;"><i class="bi bi-code-slash"></i></div>
+                <div>
+                  <h6 class="mb-0 fw-bold" style="font-size: 0.95rem;">Web Development Fundamentals</h6>
+                  <small class="text-muted">Instructor: Ayesha Rehman</small>
+                </div>
+              </div>
+              <span class="badge bg-primary-subtle text-primary" style="font-size: 0.72rem; padding: 0.25rem 0.6rem;">In Progress</span>
+            </div>
+            <div class="d-flex align-items-center gap-3 mt-3">
+              <div class="flex-grow-1">
+                <div class="progress" style="height: 8px;">
+                  <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" role="progressbar" style="width: 65%;" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <span class="fw-bold fs-7">65%</span>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mt-3 pt-2 border-top">
+              <small class="text-muted"><i class="bi bi-journal-text me-1"></i> 14 of 22 lessons completed</small>
+              <a href="#" class="btn btn-sm sb-btn-sm-primary py-1 px-3">Resume</a>
+            </div>
+          </div>
+
+          <!-- Course 2 -->
+          <div class="p-3 border rounded-3 bg-light">
+            <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-2">
+              <div class="d-flex align-items-center gap-3">
+                <div class="sb-icon-box sb-icon-teal flex-shrink-0" style="width: 40px; height: 40px; font-size: 1rem;"><i class="bi bi-bar-chart"></i></div>
+                <div>
+                  <h6 class="mb-0 fw-bold" style="font-size: 0.95rem;">Data Science Essentials with Python</h6>
+                  <small class="text-muted">Instructor: Bilal Khan</small>
+                </div>
+              </div>
+              <span class="badge bg-primary-subtle text-primary" style="font-size: 0.72rem; padding: 0.25rem 0.6rem;">In Progress</span>
+            </div>
+            <div class="d-flex align-items-center gap-3 mt-3">
+              <div class="flex-grow-1">
+                <div class="progress" style="height: 8px;">
+                  <div class="progress-bar progress-bar-striped progress-bar-animated bg-info" role="progressbar" style="width: 25%;" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <span class="fw-bold fs-7">25%</span>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mt-3 pt-2 border-top">
+              <small class="text-muted"><i class="bi bi-journal-text me-1"></i> 4 of 16 lessons completed</small>
+              <a href="#" class="btn btn-sm sb-btn-sm-primary py-1 px-3">Resume</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Recommended Jobs -->
+        <div class="sb-icon-card h-auto p-4">
+          <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+            <h4 class="m-0 fw-bold" style="font-family:'Poppins',sans-serif;">Recommended Jobs</h4>
+            <a href="jobs.html" class="btn sb-btn-sm-outline">View All Jobs</a>
+          </div>
+          
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="p-3 border rounded-3 bg-light">
+                <div class="d-flex align-items-center gap-3 mb-2">
+                  <div class="sb-joblist-avatar" style="width: 36px; height: 36px; font-size: 0.8rem; border-radius: 8px;">TN</div>
+                  <div>
+                    <h6 class="mb-0 fw-bold" style="font-size: 0.88rem;">Junior Frontend Developer</h6>
+                    <small class="text-muted">TechNova &middot; Lahore</small>
+                  </div>
+                </div>
+                <div class="mt-2 mb-3">
+                  <span class="badge bg-white text-dark me-1 border" style="font-size: 0.72rem;">Full-time</span>
+                  <span class="badge bg-white text-dark border" style="font-size: 0.72rem;">PKR 80k-120k</span>
+                </div>
+                <a href="jobs.html" class="btn btn-sm sb-btn-sm-outline w-100 py-1">Apply Now</a>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 border rounded-3 bg-light">
+                <div class="d-flex align-items-center gap-3 mb-2">
+                  <div class="sb-joblist-avatar" style="width: 36px; height: 36px; font-size: 0.8rem; border-radius: 8px;">SL</div>
+                  <div>
+                    <h6 class="mb-0 fw-bold" style="font-size: 0.88rem;">Data Analyst Intern</h6>
+                    <small class="text-muted">Systems Ltd &middot; Karachi</small>
+                  </div>
+                </div>
+                <div class="mt-2 mb-3">
+                  <span class="badge bg-white text-dark me-1 border" style="font-size: 0.72rem;">Internship</span>
+                  <span class="badge bg-white text-dark border" style="font-size: 0.72rem;">PKR 35k-45k</span>
+                </div>
+                <a href="jobs.html" class="btn btn-sm sb-btn-sm-outline w-100 py-1">Apply Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Mentors & Profile -->
+      <div class="col-lg-4 reveal">
+        <!-- Upcoming Mentor Sessions -->
+        <div class="sb-icon-card h-auto p-4 mb-4">
+          <h4 class="mb-3 fw-bold" style="font-family:'Poppins',sans-serif;">Mentor Sessions</h4>
+          
+          <div class="p-3 border rounded-3 bg-light mb-3">
+            <div class="d-flex align-items-center gap-3 mb-2">
+              <div class="sb-mentor-avatar sb-avatar-sm flex-shrink-0">AR</div>
+              <div>
+                <h6 class="mb-0 fw-bold" style="font-size: 0.88rem;">Ayesha Rehman</h6>
+                <small class="text-muted">Frontend Lead &middot; Systems Ltd</small>
+              </div>
+            </div>
+            <div class="d-flex align-items-center gap-2 mt-3 text-secondary" style="font-size: 0.78rem;">
+              <i class="bi bi-calendar3 text-primary"></i> <span>Friday, July 18 &middot; 4:00 PM</span>
+            </div>
+            <div class="d-flex align-items-center gap-2 mt-1 text-secondary" style="font-size: 0.78rem;">
+              <i class="bi bi-camera-video text-primary"></i> <span>Google Meet Video Call</span>
+            </div>
+            <button class="btn btn-sm sb-btn-sm-primary w-100 mt-3 py-1">Join Meeting</button>
+          </div>
+
+          <div class="p-3 border rounded-3 bg-light" style="border-style: dashed !important; border-width: 1.5px !important; background: var(--sb-bg-tint) !important;">
+            <div class="text-center py-2">
+              <p class="mb-2 text-muted" style="font-size: 0.82rem;">Need career advice or code review?</p>
+              <a href="about.html" class="btn btn-sm sb-btn-sm-outline py-1 px-3">Book Session</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Career Quiz Recommendation -->
+        <div class="sb-icon-card h-auto p-4 text-white" style="background: linear-gradient(135deg, var(--sb-primary), #1d4ed8); border: none;">
+          <h5 class="fw-bold mb-2 text-white" style="font-family:'Poppins',sans-serif;">Best Career Match</h5>
+          <div class="d-flex align-items-center gap-3 my-3">
+            <div class="sb-icon-box bg-white text-primary flex-shrink-0" style="width: 44px; height: 44px; font-size: 1.25rem;" id="dashCareerIcon"><i class="bi bi-window-stack"></i></div>
+            <div>
+              <h6 class="mb-0 fw-bold text-white" style="font-size: 0.95rem;" id="dashCareerTitle">Frontend Developer</h6>
+              <small class="text-white-50" style="font-size: 0.75rem;">Determined by Career Quiz</small>
+            </div>
+          </div>
+          <p class="mb-3 text-white-50" id="dashCareerDesc" style="font-size: 0.82rem;">You enjoy building things people can see and use. You like combining design with logic to build interactive websites and apps.</p>
+          <a href="careers.html" class="btn btn-sm btn-light text-primary fw-bold w-100 py-2" style="border-radius: 8px; font-size: 0.85rem;">Explore Roadmap</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="sb-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="navbar-brand sb-brand sb-brand-footer" href="index.html">
+          <span class="sb-brand-icon"><i class="bi bi-mortarboard-fill"></i></span>
+          Skill<span class="text-accent">Bridge</span> Pakistan
+        </a>
+        <p class="sb-footer-text">Bridging the gap between learning and career success for students, graduates, professionals, and employers across Pakistan.</p>
+        <div class="sb-social">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="sb-footer-head">Quick links</h6>
+        <ul class="sb-footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+          <li><a href="courses.html">Courses</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="sb-footer-head">Explore</h6>
+        <ul class="sb-footer-links">
+          <li><a href="institutes.html">Institutes</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="sb-footer-head">Resources</h6>
+        <ul class="sb-footer-links">
+          <li><a href="careers.html">Career Roadmaps</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="courses.html">Learning Resources</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="sb-footer-head">Contact</h6>
+        <ul class="sb-footer-links">
+          <li><i class="bi bi-envelope"></i> hello@skillbridge.pk</li>
+          <li><i class="bi bi-telephone"></i> +92 300 0000000</li>
+          <li><i class="bi bi-geo-alt"></i> Islamabad, Pakistan</li>
+        </ul>
+      </div>
+    </div>
+    <hr class="sb-footer-rule">
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 sb-footer-bottom">
+      <p class="mb-0">&copy; 2026 Skill Bridge Pakistan. All rights reserved.</p>
+      <div class="d-flex gap-3">
+        <a href="#" class="sb-footer-legal">Privacy Policy</a>
+        <a href="#" class="sb-footer-legal">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
